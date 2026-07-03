@@ -1,0 +1,118 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --x-backgroundlighttheme-bglevel-1: rgba(247, 249, 253, 1);
+  --x-textlighttheme-default: rgba(2, 9, 23, 1);
+  --x-textdarktheme-default: rgba(254, 254, 254, 1);
+  --x-textlighttheme-muted: rgba(96, 100, 109, 1);
+  --swatchlight-600: rgba(188, 193, 203, 1);
+  --x-borderlighttheme-border: rgba(221, 227, 238, 1);
+  --x-backgroundlighttheme-bglevel0: rgba(254, 254, 254, 1);
+  --colorgraywhite: rgba(255, 255, 255, 1);
+  --swatchprimary-900: rgba(46, 18, 28, 1);
+  --x-backgroundlighttheme-bglevel1: rgba(254, 254, 254, 1);
+  
+  --web-heading-desktop-h1-bold-font-family: "TT Commons", Helvetica;
+  --web-heading-desktop-h1-bold-font-weight: 700;
+  --web-heading-desktop-h1-bold-font-size: 48px;
+  --web-heading-desktop-h1-bold-letter-spacing: 0px;
+  --web-heading-desktop-h1-bold-line-height: 48px;
+  --web-heading-desktop-h1-bold-font-style: normal;
+  
+  --web-heading-desktop-h6-bold-font-family: "TT Commons", Helvetica;
+  --web-heading-desktop-h6-bold-font-weight: 700;
+  --web-heading-desktop-h6-bold-font-size: 18px;
+  --web-heading-desktop-h6-bold-letter-spacing: 0.4px;
+  --web-heading-desktop-h6-bold-line-height: 24px;
+  --web-heading-desktop-h6-bold-font-style: normal;
+  
+  --web-heading-desktop-h3-bold-font-family: "TT Commons", Helvetica;
+  --web-heading-desktop-h3-bold-font-weight: 700;
+  --web-heading-desktop-h3-bold-font-size: 32px;
+  --web-heading-desktop-h3-bold-letter-spacing: 0px;
+  --web-heading-desktop-h3-bold-line-height: 32px;
+  --web-heading-desktop-h3-bold-font-style: normal;
+  
+  --web-heading-desktop-h5-bold-font-family: "TT Commons", Helvetica;
+  --web-heading-desktop-h5-bold-font-weight: 700;
+  --web-heading-desktop-h5-bold-font-size: 20px;
+  --web-heading-desktop-h5-bold-letter-spacing: 0.4px;
+  --web-heading-desktop-h5-bold-line-height: 24px;
+  --web-heading-desktop-h5-bold-font-style: normal;
+  
+  --web-heading-desktop-h5-regular-font-family: "TT Commons", Helvetica;
+  --web-heading-desktop-h5-regular-font-weight: 400;
+  --web-heading-desktop-h5-regular-font-size: 20px;
+  --web-heading-desktop-h5-regular-letter-spacing: 0.4px;
+  --web-heading-desktop-h5-regular-line-height: 24px;
+  --web-heading-desktop-h5-regular-font-style: normal;
+  
+  --web-body-text-paragraph-bold-font-family: "TT Commons", Helvetica;
+  --web-body-text-paragraph-bold-font-weight: 700;
+  --web-body-text-paragraph-bold-font-size: 18px;
+  --web-body-text-paragraph-bold-letter-spacing: 0.24px;
+  --web-body-text-paragraph-bold-line-height: 24px;
+  --web-body-text-paragraph-bold-font-style: normal;
+  
+  --web-body-text-paragraph-regular-font-family: "TT Commons", Helvetica;
+  --web-body-text-paragraph-regular-font-weight: 400;
+  --web-body-text-paragraph-regular-font-size: 18px;
+  --web-body-text-paragraph-regular-letter-spacing: 0.24px;
+  --web-body-text-paragraph-regular-line-height: 24px;
+  --web-body-text-paragraph-regular-font-style: normal;
+  
+  --label-label-font-family: "Plus Jakarta Sans", Helvetica;
+  --label-label-font-weight: 500;
+  --label-label-font-size: 16px;
+  --label-label-letter-spacing: 0px;
+  --label-label-line-height: 100%;
+  --label-label-font-style: normal;
+  
+  --web-subtitle-subtitle-2-medium-font-family: "TT Commons", Helvetica;
+  --web-subtitle-subtitle-2-medium-font-weight: 500;
+  --web-subtitle-subtitle-2-medium-font-size: 18px;
+  --web-subtitle-subtitle-2-medium-letter-spacing: 0px;
+  --web-subtitle-subtitle-2-medium-line-height: 22px;
+  --web-subtitle-subtitle-2-medium-font-style: normal;
+  
+  --web-button-small-font-family: "TT Commons", Helvetica;
+  --web-button-small-font-weight: 700;
+  --web-button-small-font-size: 18px;
+  --web-button-small-letter-spacing: 0.4px;
+  --web-button-small-line-height: 24px;
+  --web-button-small-font-style: normal;
+  
+  --theme-interactive-interactive-border-active: rgba(81, 46, 171, 1);
+  --theme-input-input-surface: rgba(255, 255, 255, 0.9);
+  --theme-input-input-border: rgba(13, 0, 77, 0.32);
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0px;
+  height: 100%;
+  font-family: var(--web-body-text-paragraph-regular-font-family);
+}
+
+button:focus-visible {
+  outline: 2px solid #4a90e2 !important;
+  outline: -webkit-focus-ring-color auto 5px !important;
+}
+
+a {
+  text-decoration: none;
+}
+
+#root {
+  height: 100vh;
+  width: 100vw;
+}

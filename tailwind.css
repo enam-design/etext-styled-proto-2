@@ -1,0 +1,177 @@
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .all-\[unset\] {
+    all: unset;
+  }
+}
+
+:root {
+  --body-body-small-font-family: "Plus Jakarta Sans", Helvetica;
+  --body-body-small-font-size: 14px;
+  --body-body-small-font-style: normal;
+  --body-body-small-font-weight: 400;
+  --body-body-small-letter-spacing: 0px;
+  --body-body-small-line-height: 160%;
+  --colorgraywhite: rgba(255, 255, 255, 1);
+  --dsc-2: rgba(0, 0, 0, 1);
+  --label-label-font-family: "Plus Jakarta Sans", Helvetica;
+  --label-label-font-size: 16px;
+  --label-label-font-style: normal;
+  --label-label-font-weight: 500;
+  --label-label-letter-spacing: 0px;
+  --label-label-line-height: 100%;
+  --label-label-small-font-family: "Plus Jakarta Sans", Helvetica;
+  --label-label-small-font-size: 14px;
+  --label-label-small-font-style: normal;
+  --label-label-small-font-weight: 500;
+  --label-label-small-letter-spacing: 0px;
+  --label-label-small-line-height: 100%;
+  --swatchlight-600: rgba(188, 193, 203, 1);
+  --swatchprimary-900: rgba(46, 18, 28, 1);
+  --web-body-text-paragraph-bold-font-family: "TT Commons", Helvetica;
+  --web-body-text-paragraph-bold-font-size: 18px;
+  --web-body-text-paragraph-bold-font-style: normal;
+  --web-body-text-paragraph-bold-font-weight: 700;
+  --web-body-text-paragraph-bold-letter-spacing: 0.23999999463558197px;
+  --web-body-text-paragraph-bold-line-height: 24px;
+  --web-body-text-paragraph-regular-font-family: "TT Commons", Helvetica;
+  --web-body-text-paragraph-regular-font-size: 18px;
+  --web-body-text-paragraph-regular-font-style: normal;
+  --web-body-text-paragraph-regular-font-weight: 400;
+  --web-body-text-paragraph-regular-letter-spacing: 0.23999999463558197px;
+  --web-body-text-paragraph-regular-line-height: 24px;
+  --web-button-small-font-family: "TT Commons", Helvetica;
+  --web-button-small-font-size: 18px;
+  --web-button-small-font-style: normal;
+  --web-button-small-font-weight: 700;
+  --web-button-small-letter-spacing: 0.4000000059604645px;
+  --web-button-small-line-height: 24px;
+  --web-heading-desktop-h1-bold-font-family: "TT Commons", Helvetica;
+  --web-heading-desktop-h1-bold-font-size: 48px;
+  --web-heading-desktop-h1-bold-font-style: normal;
+  --web-heading-desktop-h1-bold-font-weight: 700;
+  --web-heading-desktop-h1-bold-letter-spacing: 0px;
+  --web-heading-desktop-h1-bold-line-height: 48px;
+  --web-heading-desktop-h3-bold-font-family: "TT Commons", Helvetica;
+  --web-heading-desktop-h3-bold-font-size: 32px;
+  --web-heading-desktop-h3-bold-font-style: normal;
+  --web-heading-desktop-h3-bold-font-weight: 700;
+  --web-heading-desktop-h3-bold-letter-spacing: 0px;
+  --web-heading-desktop-h3-bold-line-height: 32px;
+  --web-heading-desktop-h5-bold-font-family: "TT Commons", Helvetica;
+  --web-heading-desktop-h5-bold-font-size: 20px;
+  --web-heading-desktop-h5-bold-font-style: normal;
+  --web-heading-desktop-h5-bold-font-weight: 700;
+  --web-heading-desktop-h5-bold-letter-spacing: 0.4000000059604645px;
+  --web-heading-desktop-h5-bold-line-height: 24px;
+  --web-heading-desktop-h5-regular-font-family: "TT Commons", Helvetica;
+  --web-heading-desktop-h5-regular-font-size: 20px;
+  --web-heading-desktop-h5-regular-font-style: normal;
+  --web-heading-desktop-h5-regular-font-weight: 400;
+  --web-heading-desktop-h5-regular-letter-spacing: 0.4000000059604645px;
+  --web-heading-desktop-h5-regular-line-height: 24px;
+  --web-heading-desktop-h6-bold-font-family: "TT Commons", Helvetica;
+  --web-heading-desktop-h6-bold-font-size: 18px;
+  --web-heading-desktop-h6-bold-font-style: normal;
+  --web-heading-desktop-h6-bold-font-weight: 700;
+  --web-heading-desktop-h6-bold-letter-spacing: 0.4000000059604645px;
+  --web-heading-desktop-h6-bold-line-height: 24px;
+  --web-subtitle-subtitle-2-medium-font-family: "TT Commons", Helvetica;
+  --web-subtitle-subtitle-2-medium-font-size: 18px;
+  --web-subtitle-subtitle-2-medium-font-style: normal;
+  --web-subtitle-subtitle-2-medium-font-weight: 500;
+  --web-subtitle-subtitle-2-medium-letter-spacing: 0px;
+  --web-subtitle-subtitle-2-medium-line-height: 22px;
+  --x-backgroundlighttheme-bglevel-1: rgba(247, 249, 253, 1);
+  --x-backgroundlighttheme-bglevel0: rgba(254, 254, 254, 1);
+  --x-backgroundlighttheme-bglevel1: rgba(254, 254, 254, 1);
+  --x-borderlighttheme-border: rgba(221, 227, 238, 1);
+  --x-textdarktheme-default: rgba(254, 254, 254, 1);
+  --x-textlighttheme-default: rgba(2, 9, 23, 1);
+  --x-textlighttheme-muted: rgba(96, 100, 109, 1);
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 47.4% 11.2%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 47.4% 11.2%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+
+    --card: transparent;
+    --card-foreground: 222.2 47.4% 11.2%;
+
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 100% 50%;
+    --destructive-foreground: 210 40% 98%;
+
+    --ring: 215 20.2% 65.1%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 224 71% 4%;
+    --foreground: 213 31% 91%;
+
+    --muted: 223 47% 11%;
+    --muted-foreground: 215.4 16.3% 56.9%;
+
+    --accent: 216 34% 17%;
+    --accent-foreground: 210 40% 98%;
+
+    --popover: 224 71% 4%;
+    --popover-foreground: 215 20.2% 65.1%;
+
+    --border: 216 34% 17%;
+    --input: 216 34% 17%;
+
+    --card: transparent;
+    --card-foreground: 213 31% 91%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 1.2%;
+
+    --secondary: 222.2 47.4% 11.2%;
+    --secondary-foreground: 210 40% 98%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+
+    --ring: 216 34% 17%;
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
